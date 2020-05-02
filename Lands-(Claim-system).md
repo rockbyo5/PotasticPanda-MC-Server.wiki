@@ -2,6 +2,7 @@
 Here is a list of commands you might find useful.
 
 ## Plugins
+
 ### Lands (Claim system)
 
 #### Accepting invites
@@ -72,9 +73,11 @@ Here is a list of commands you might find useful.
 ```
 /Lands menu
 ```
-
+```
 Append "here" to the command to open the GUI
 for the chunk you're standing in.
+```
+
 #### Open Lands GUI for the chnk you're standing in.\
 ```
 /Lands menu here
@@ -87,60 +90,122 @@ for the chunk you're standing in.
 ```
 /Lands selection
 ```
+```
 Possible actions:
 /Lands claim
 /Lands unclaim
 /Lands leave
 /Lands trust
 /Lands untrust
+```
 
 #### Select a region for actions like /Lands claim
 ```
 /Lands setrole <player> <role>
 ```
+```
 Append "here" to the command to set the role
 in the chunk you're standing in.
+```
 
+#### Set spawn for land
+```
 /Lands setSpawn
-Set spawn for land
+```
 
+#### Set spawn for land
+```
 /Lands spawn [land]
-Teleport to land spawn
+```
 
+#### Teleport to a claimed land chunk
+```
 /Lands teleport <x> <z>
-Teleport to a claimed land chunk
+```
 
+#### Show top ten lands
+```
 /Lands top
-Show top ten lands
+```
 
+#### Show top ten lands
+```
 /Lands trust <player>
-Trust player to land.
+```
+```
 Append "here" to command to trust the player
 in the chunk you're stading in.
+```
 
+#### Trust player to the chunk you're standing in.
+```
 /Lands trust <player> here
-Trust player to the chunk you're standing in.\
+```
 
+#### Unclaim a chunk
+```
 /Lands unclaim
-Unclaim a chunk
+```
 
+#### Untrust player.
+```
 /Lands untrust <player>
-Untrust player.
+```
+```
 Append "here" to the command to untrust the player
 in the chunk you're standing in.
+```
+
+#### Untrust player from the chunk you're standing in.
+```
+/Lands untrust <player> here
+```
+
+#### Visualize land borders
+```
+/Lands view
+```
+
+#### Teleport to random location.
+```
+/Lands wild
+```
+
+#### Withraw money from land bank
+```
+/Lands withdraw [land] <amount>
+```
+
+#### Unclaim a chunk
+```
+/Lands unclaim
+```
+
+#### Untrust player.
+```
+/Lands untrust <player>
+```
+```
+Append "here" to the command to untrust the player
+in the chunk you're standing in.
+```
+
+#### Untrust player from the chunk you're standing in.
+```
 
 /Lands untrust <player> here
-Untrust player from the c
-***
-hunk you're standing in.\
+```
 
+#### Visualize land borders
+```
 /Lands view
-Visualize land borders
-
+```
+#### Teleport to random location.
+```
 /Lands wild
-Teleport to random location.
-You can set options for this in config.
+```
 
+#### Withraw money from land bank
+```
 /Lands withdraw [land] <amount>
-Withraw money from land bank``
-***
+```
