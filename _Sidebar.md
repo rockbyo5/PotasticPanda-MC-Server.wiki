@@ -1,5 +1,5 @@
 # Rules and guidelines
-## Rules
+## [Rules](https://github.com/rockbyo5/PotasticPanda-MC-Server/wiki/Rules)
 ## [Encouraged behavior](https://github.com/rockbyo5/PotasticPanda-MC-Server/wiki/Encouraged-behavior)
 # Commands
 ## [Basic commands](https://github.com/rockbyo5/PotasticPanda-MC-Server/wiki/Basic-commands)
