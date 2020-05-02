@@ -1,3 +1,6 @@
+# Rules and guidelines
+## Rules
+## [Encouraged behavior](https://github.com/rockbyo5/PotasticPanda-MC-Server/wiki/Encouraged-behavior)
 # Commands
-## Lands commands (claims)
-## Basic commands
+## [Basic commands](https://github.com/rockbyo5/PotasticPanda-MC-Server/wiki/Basic-commands)
+## [Lands commands](https://github.com/rockbyo5/PotasticPanda-MC-Server/wiki/Lands-(Claim-system))
