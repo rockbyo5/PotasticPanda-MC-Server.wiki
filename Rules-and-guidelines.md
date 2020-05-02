@@ -20,7 +20,7 @@ First and foremost, this server is created and administrated by people that use 
 ### Ingame behavior
 - Griefing is not be tolerated. We have a claim system in place to help people protect their homes and constructions, but if for whatever reason, someone's building is unclaimed, you are not allowed to damage it or to take their belongings.
 - When Jeannie (PotasticP) is streaming, do not give her gear and items unless she asks for it. Giving her endgame items breaks the fun both for her and the stream viewers since she doesn't have anything left to do after that.
-- When Jeannie is streaming, don't harrass her with messages, don't follow her around.
+- When Jeannie is streaming, don't harrass her with messages and don't follow her around.
 
 ## Encouraged behavior!
 On this server, most people consider themselves and the other player as a friendly comunity where they can meet and interact with nice people. Nice and friendly behavior goes a long way into making the server enjoyable for everyone. Here is examples of what we like seeing on the server:
